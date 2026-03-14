@@ -1,0 +1,21 @@
+{
+  "rows": 850,
+  "features_used": [
+    "Age",
+    "Edu",
+    "Years Employed",
+    "Income",
+    "Card Debt",
+    "Other Debt",
+    "Defaulted",
+    "DebtIncomeRatio"
+  ],
+  "best_k": 4,
+  "silhouette_score": 0.2012,
+  "cluster_sizes": {
+    "0": 211,
+    "1": 275,
+    "2": 281,
+    "3": 83
+  }
+}
